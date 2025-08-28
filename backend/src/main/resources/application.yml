@@ -1,0 +1,5 @@
+spring:
+  security:
+    jwt:
+      secret: your-super-secret-key-that-is-at-least-64-bytes-long-for-hs512-to-work-correctly
+      expiration: 86400000 # 24 hours
